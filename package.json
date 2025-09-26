@@ -1,0 +1,17 @@
+{
+  "name": "reminder-and-review-boost-v7-refined",
+  "version": "7.0.1",
+  "private": true,
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "serve": "vite preview"
+  },
+  "dependencies": {
+    "@supabase/supabase-js": "2.45.4",
+    "date-fns": "3.6.0",
+    "react": "18.3.1",
+    "react-dom": "18.3.1",
+    "vite": "5.4.8"
+  }
+}
